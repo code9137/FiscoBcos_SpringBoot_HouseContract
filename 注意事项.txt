@@ -1,0 +1,8 @@
+前端传入后端的时间应该为时间戳(秒)
+	- 例如:/AgreementSign的 _leaseStartDate: 租聘开始时间(时间戳),
+     				_leaseEndDate: 租聘结束时间(时间戳)
+
+	- 因为Solidity合约没有 Date 类型的变量
+
+若想修改 合约地址,租客/房东的账户地址时,请在后端的conf.properties中修改
+

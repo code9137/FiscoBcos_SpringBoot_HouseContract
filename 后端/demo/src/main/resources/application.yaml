@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: demo
+#    指定 url 账号 密码 驱动
+  datasource:
+    url: jdbc:mysql://127.0.0.1:3306/lease
+    username: root
+    password: MySQL999
+    driver-class-name: com.mysql.cj.jdbc.Driver
